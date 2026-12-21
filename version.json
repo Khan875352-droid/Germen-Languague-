@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "notes": "Online update check যোগ হইছে। বাকি সব offline।",
+  "apk": {
+    "com.rifat.germancourse": "https://github.com/Khan875352-droid/Germen-Languague-/releases/download/v1.1/german-a1-b2-course.apk"
+  }
+}
